@@ -1,0 +1,10 @@
+{
+  "name": "com.gargrimm.hipcloth-weight-editor",
+  "displayName": "Hip Cloth Weight Editor",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Paint and redistribute clothing skin weights toward the hips in the Unity Editor.",
+  "author": {
+    "name": "Gargrimm"
+  }
+}
